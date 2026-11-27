@@ -1,3 +1,5 @@
+//Find the Maximum and Minimum values in the given array
+
 package Arrays;
 public class Max_Min {
     public static void main(String[] args) {
